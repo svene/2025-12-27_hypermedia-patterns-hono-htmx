@@ -1,11 +1,11 @@
 import {Hono} from "hono";
 import { serveStatic } from 'hono/bun'
-import {m00, M00Menu} from "./m00hello/m00";
-import {m01, M01Menu} from "./m01html/m01";
-import {m02, M02Menu} from "./m02jsx/m02";
-import {m03, M03Menu} from "./m03pages/m03";
-import {m04, M04Menu} from "./m04uipatterns/m04";
-import {m05, M05Menu} from "./m05htmx/m05";
+import {s00, S00Menu} from "./s00hello/s00";
+import {s01, S01Menu} from "./s01html/s01";
+import {s02, S02Menu} from "./s02jsx/s02";
+import {s03, S03Menu} from "./s03pages/s03";
+import {s04, S04Menu} from "./s04uipatterns/s04";
+import {s05, S05Menu} from "./s05htmx/s05";
 
 function init(app: Hono) {
 	app.use('/static/*', serveStatic({ root: './' }))
@@ -29,12 +29,12 @@ function init(app: Hono) {
 						</div>
 					</section>
 
-					<M00Menu></M00Menu>
-					<M01Menu></M01Menu>
-					<M02Menu></M02Menu>
-					<M03Menu></M03Menu>
-					<M04Menu></M04Menu>
-					<M05Menu></M05Menu>
+					<S00Menu></S00Menu>
+					<S01Menu></S01Menu>
+					<S02Menu></S02Menu>
+					<S03Menu></S03Menu>
+					<S04Menu></S04Menu>
+					<S05Menu></S05Menu>
 
 				</div>
 				</body>
@@ -43,12 +43,12 @@ function init(app: Hono) {
 		)
 	});
 
-	m00.init(app);
-	m01.init(app);
-	m02.init(app);
-	m03.init(app);
-	m04.init(app);
-	m05.init(app);
+	s00.init(app);
+	s01.init(app);
+	s02.init(app);
+	s03.init(app);
+	s04.init(app);
+	s05.init(app);
 }
 
 export const mainpage = {
