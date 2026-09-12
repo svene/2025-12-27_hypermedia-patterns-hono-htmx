@@ -17,7 +17,7 @@ export const S03d04MpaLayout = (props: {selectedMenu: string, children: Child })
 	<section className="hero is-link">
 		<div className="hero-body">
 			<p className="title">Template Based Application/Page Patterns</p>
-			<p className="subtitle">SSFE-Patterns Demo with HONO-JSX</p>
+			<p className="subtitle">Hypermedia-Patterns Demo with HONO-JSX</p>
 		</div>
 	</section>
 

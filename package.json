@@ -1,5 +1,5 @@
 {
-  "name": "2025-12-27_ssfe-patterns-hono-htmx",
+  "name": "2025-12-27_hypermedia-patterns-hono-htmx",
   "scripts": {
     "dev": "bun run --hot src/index.ts"
   },
