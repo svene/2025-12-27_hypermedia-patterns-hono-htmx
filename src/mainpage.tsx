@@ -1,5 +1,5 @@
 import {Hono} from "hono";
-import { serveStatic } from 'hono/bun'
+import { serveStatic } from '@hono/bun'
 import {s00, S00Menu} from "./s00hello/s00";
 import {s01, S01Menu} from "./s01html/s01";
 import {s02, S02Menu} from "./s02jsx/s02";
